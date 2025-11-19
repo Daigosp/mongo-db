@@ -1,0 +1,10 @@
+db.createCollection("gojo");
+db.createCollection("sukuna");
+db.createCollection("itadori");
+db.createCollection("megumi");
+db.createCollection("yuta");
+db.createCollection("maki");
+db.createCollection("naoya");
+db.createCollection("choso");
+db.createCollection("hakari");
+db.createCollection("kashimo");

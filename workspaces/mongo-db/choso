@@ -1,0 +1,8 @@
+{
+  "acknowledged": true,
+  "insertedIds": {
+    "0": {
+      "$oid": "691e07c61f4c50ef9220787e"
+    }
+  }
+}
