@@ -1,0 +1,16 @@
+
+
+
+db.clientes.insertOne(
+
+{
+
+Nombre: "Pedro Perez",
+Edad: 51,
+
+Dirección: {Calle: "Av. Constituyentes", "Número":33, 
+
+Ciudad:"Querétaro"},
+Teléfono: "3032023322"
+}
+)
